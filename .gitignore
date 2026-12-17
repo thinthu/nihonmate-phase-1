@@ -1,0 +1,10 @@
+.env
+node_modules/
+dist/
+target/
+__pycache__/
+*.pyc
+.venv/
+ai-services/models/*.joblib
+*.log
+.DS_Store
